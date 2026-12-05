@@ -8,6 +8,7 @@
 
 [![GitHub Pages](https://img.shields.io/badge/🌐_项目主页_&_3D交互爆炸图-foursheepliu.github.io/Beni--E--ear-F26522?style=for-the-badge)](https://foursheepliu.github.io/Beni-E-ear/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](./LICENSE)
+[![Mentioned in Awesome Beni](https://awesome.re/mentioned-badge.svg)](https://github.com/Mondo-Robotics/awesome-beni)
 
 <br/>
 
